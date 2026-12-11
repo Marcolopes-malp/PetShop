@@ -1,0 +1,10 @@
+.next
+node_modules
+out
+build
+package-lock.json
+public/images
+*.png
+*.jpg
+*.tsbuildinfo
+next-env.d.ts

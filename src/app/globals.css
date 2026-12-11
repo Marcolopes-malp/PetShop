@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-brand-brown: #4a1e05;
+  --color-brand-brown-light: #6b3010;
+  --color-brand-orange: #f26522;
+  --color-brand-orange-dark: #d94e0f;
+  --color-brand-yellow: #ffd100;
+  --color-brand-cream: #faf6ef;
+  --color-brand-red: #d92027;
+  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf8f5;
+  color: #1f1b18;
+  font-family:
+    var(--font-plus-jakarta),
+    system-ui,
+    -apple-system,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom thin scrollbar for horizontal strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
